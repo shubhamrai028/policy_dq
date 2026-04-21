@@ -1,0 +1,12 @@
+{
+  "name": "Post-Generate Architecture Check",
+  "version": "1.0.0",
+  "description": "After each task completes, remind the agent to verify architectural boundaries are respected.",
+  "when": {
+    "type": "postTaskExecution"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Before marking this task complete, verify the following architectural rules:\n\n1. CLI (`cli.py`) contains no business logic — only argument parsing, API calls, and exit codes.\n2. Validators (`validators/`) are pure functions — no file I/O, no network calls, no printing.\n3. API layer (`api.py`) does not print to stdout/stderr and does not write files.\n4. No circular imports — dependency direction must be: cli → api → validators/parsers/rules/reporters → models.\n5. Each validator file contains exactly one public validator function.\n\nIf any of these rules are violated in the code written during this task, fix the violation now before proceeding."
+  }
+}

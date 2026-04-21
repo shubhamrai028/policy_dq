@@ -1,0 +1,5 @@
+project: policy_dq
+language: python
+entrypoints:
+  - src/policy_dq/cli.py
+  - src/policy_dq/api.py

@@ -1,0 +1,22 @@
+{
+  "dataset_path": "sample_data/sample.csv",
+  "error_count": 1,
+  "passed": false,
+  "quality_score": 75.0,
+  "rule_sources": [
+    "sample_rules/sample.yaml"
+  ],
+  "timestamp": "2026-04-21T08:21:15.604604+00:00",
+  "total_rows": 4,
+  "violation_count": 1,
+  "violations": [
+    {
+      "field": "email",
+      "message": "Field 'email' value 'invalid-email' does not match pattern '^[^@]+@[^@]+\\.[^@]+$'.",
+      "row_index": 3,
+      "rule_type": "regex",
+      "severity": "error"
+    }
+  ],
+  "warning_count": 0
+}

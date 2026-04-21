@@ -1,0 +1,19 @@
+rules:
+  - type: required
+    field: id
+
+  - type: type
+    field: age
+    data_type: integer
+
+  - type: range
+    field: age
+    min: 18
+    max: 99
+
+  - type: regex
+    field: email
+    pattern: '^[^@]+@[^@]+\.[^@]+$'
+
+  - type: unique
+    field: id

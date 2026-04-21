@@ -1,0 +1,5 @@
+id,name,age,email
+1,Alice,25,alice@example.com
+2,Bob,27,bob@example.com
+3,Charlie,30,invalid-email
+4,David,40,david@example.com
